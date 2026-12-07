@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en" data-radius="soft">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colombo Motion | Product Launch, Explainer &amp; 3D Video Built in Code</title>
+  <meta name="description" content="Short product launch films, tactile explainers, 3D hardware cutaways, and data motion videos built in code. Fixed pricing from $175, 5-to-10 day turnaround, native 4:5, 9:16, and 16:9 masters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Colombo Motion home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Colombo Motion</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#screening-room">13 Styles</a>
+        <a href="#lanes">Pricing &amp; Retainers</a>
+        <a href="#agencies">For Agencies</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#brief">Start a brief</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- SPLIT HERO: 5-col text left, 6-col playable showreel right -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Code-rendered motion studio &middot; Remote worldwide</p>
+          <h1>Show your product doing what buyers pay for.</h1>
+          <p class="lead">
+            Custom 15 to 60 second launch films, tactile explainers, 3D hardware cutaways, and data stories authored directly in code. Crisp at muted autoplay, mastered to -14 LUFS, delivered in 5 to 10 days.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#lanes">See fixed prices</a>
+            <a class="btn btn-secondary" href="#brief">Build a 1-minute brief</a>
+          </div>
+          <p class="hero-meta">
+            Built by Alex Colombo &middot; Delivered in native 4:5, 9:16, and 16:9 MP4 masters
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="reel-frame">
+            <video
+              class="reel-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="media/00-showreel-16x9.jpg"
+              aria-label="32-second studio showreel covering 11 motion styles"
+            >
+              <source src="media/00-showreel.mp4" type="video/mp4">
+            </video>
+            <div class="reel-caption-bar">
+              <span>2026 Showreel &middot; 11 core styles in 32 seconds</span>
+              <span class="reel-tag">Sound on or off</span>
+            </div>
+          </div>
+
+          <div class="live-fact" role="note">
+            <span class="live-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Current turnaround: 5 to 7 days</strong>
+              <span>Fixed scope in writing before production starts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEALT FOCAL MOMENT: Scroll-driven word highlight statement -->
+    <section class="statement-band" aria-label="Why code-rendered video">
+      <div class="wrap statement-wrap">
+        <p class="statement-label">Why teams switch from timeline studios</p>
+        <p class="word-highlight" id="wordHighlight">
+          Traditional motion agencies lock your product inside flattened timeline files. Every film here is authored in <em class="accent-word">code</em>, so updating a screen, swapping real numbers, or exporting native 4:5 and 16:9 masters takes <em class="accent-word">minutes</em> instead of a rebuild.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCREENING ROOM: All 13 films filterable by buyer use case -->
+    <section class="screening-band" id="screening-room">
+      <div class="wrap">
+        <div class="section-head inv-head">
+          <div>
+            <p class="eyebrow eyebrow-inv">Screening room &middot; 13 playable studies</p>
+            <h2>Pick a visual grammar, or combine two.</h2>
+          </div>
+          <p class="section-sub inv-sub">
+            Every clip below was rendered directly from code with custom sound design and zero stock templates. Filter by what you are launching.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter films by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All 13 films</button>
+          <button class="filter-btn" type="button" data-filter="saas" role="tab" aria-selected="false">SaaS &amp; Apps</button>
+          <button class="filter-btn" type="button" data-filter="editorial" role="tab" aria-selected="false">Tactile &amp; Editorial</button>
+          <button class="filter-btn" type="button" data-filter="hardware" role="tab" aria-selected="false">3D &amp; Architecture</button>
+          <button class="filter-btn" type="button" data-filter="data" role="tab" aria-selected="false">Finance &amp; Data</button>
+          <button class="filter-btn" type="button" data-filter="dtc" role="tab" aria-selected="false">DTC &amp; Retail</button>
+        </div>
+
+        <div class="film-grid" id="filmGrid">
+          <article class="film-card" data-cats="saas dtc">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/12-mobile-app-3d-16x9.jpg">
+                <source src="media/12-mobile-app-3d.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>12 &middot; SaaS &amp; Mobile Apps</span>
+                <span>18s</span>
+              </div>
+              <h3>3D Floating Mobile App Launch</h3>
+              <p>Floating titanium smartphone, biometric unlock, detached glass UI layers, and haptic settlement motion for iOS, Android, and FinTech launches.</p>
+              <button class="pick-style-btn" type="button" data-style="12 - 3D Floating Mobile App Launch">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="saas">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/07-code-to-ui-16x9.jpg">
+                <source src="media/07-code-to-ui.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>07 &middot; SaaS &amp; DevTools</span>
+                <span>18s</span>
+              </div>
+              <h3>Code to Live SaaS Product Flow</h3>
+              <p>Real product screens, live syntax-to-UI transitions, guided cursor interactions, and crisp HUD metrics for software and developer tools.</p>
+              <button class="pick-style-btn" type="button" data-style="07 - Code to Live SaaS Product Flow">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="dtc">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/13-luxury-product-ad-16x9.jpg">
+                <source src="media/13-luxury-product-ad.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>13 &middot; DTC &amp; Shopify Plus</span>
+                <span>18s</span>
+              </div>
+              <h3>Editorial Luxury DTC Product Ad</h3>
+              <p>Tactile unboxing reveal, formulation cards, and live Shopify bundle and cart interaction built for paid social and PDP hero loops.</p>
+              <button class="pick-style-btn" type="button" data-style="13 - Editorial Luxury DTC Product Ad">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="hardware">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/02-exploded-3d-16x9.jpg">
+                <source src="media/02-exploded-3d.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>02 &middot; Hardware &amp; Crowdfunding</span>
+                <span>18s</span>
+              </div>
+              <h3>Exploded 3D Hardware &amp; Diagnostic Scan</h3>
+              <p>Isometric assembly cutaway with volumetric Z-scan and oscilloscope callouts. Built from product photos and specs without requiring CAD files.</p>
+              <button class="pick-style-btn" type="button" data-style="02 - Exploded 3D Hardware Scan">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="hardware">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/04-blueprint-3d-16x9.jpg">
+                <source src="media/04-blueprint-3d.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>04 &middot; Architecture &amp; PropTech</span>
+                <span>22s</span>
+              </div>
+              <h3>Blueprint to 3D Finish Configurator</h3>
+              <p>A dimensioned 2D floor plan extrudes into 3D, opens a finish panel, swaps wood and stone live, and shifts lighting to golden hour.</p>
+              <button class="pick-style-btn" type="button" data-style="04 - Blueprint to 3D Finish Studio">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="editorial dtc">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/11-papercraft-16x9.jpg">
+                <source src="media/11-papercraft.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>11 &middot; Tactile Stop-Motion</span>
+                <span>18s</span>
+              </div>
+              <h3>Pop-Up Paper-Craft Explainer</h3>
+              <p>Folded cardstock diorama animated on twos (15fps) with a slotted vehicle track and working sun pull-tab that pivots cast shadows live.</p>
+              <button class="pick-style-btn" type="button" data-style="11 - Pop-Up Paper-Craft Stop-Motion">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="editorial saas">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/09-risograph-16x9.jpg">
+                <source src="media/09-risograph.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>09 &middot; B2B Storytelling</span>
+                <span>18s</span>
+              </div>
+              <h3>Risograph 2.5D Story on Twos</h3>
+              <p>Three-plate soy-ink overprints with boiling hand-drawn outlines and physical cause-and-effect storytelling that cuts through generic B2B feeds.</p>
+              <button class="pick-style-btn" type="button" data-style="09 - Risograph 2.5D Story on Twos">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="data">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/06-compounding-16x9.jpg">
+                <source src="media/06-compounding.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>06 &middot; FinTech &amp; Wealth Media</span>
+                <span>18s</span>
+              </div>
+              <h3>Compounding Engine Financial Story</h3>
+              <p>Editorial Financial Times and Monocle grade 36-month divergence chart driven directly by real numbers in Python.</p>
+              <button class="pick-style-btn" type="button" data-style="06 - Compounding Engine Financial Chart">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="data hardware">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/08-terrain-3d-16x9.jpg">
+                <source src="media/08-terrain-3d.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>08 &middot; Geospatial &amp; Climate Data</span>
+                <span>18s</span>
+              </div>
+              <h3>Topography 3D Pure Python Terrain</h3>
+              <p>52x52 elevation mesh flyover with rotating directional sun, glowing contour bands, and live cross-section telemetry HUD.</p>
+              <button class="pick-style-btn" type="button" data-style="08 - Topography 3D Terrain Data">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="editorial">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/10-type-petals-16x9.jpg">
+                <source src="media/10-type-petals.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>10 &middot; Brand &amp; Editorial Reveal</span>
+                <span>18s</span>
+              </div>
+              <h3>Words Have Weight (Type Petals)</h3>
+              <p>520 live ink glyphs peel off a headline on textured washi paper, swirl into a botanical lotus, and lock into an editorial brand card.</p>
+              <button class="pick-style-btn" type="button" data-style="10 - Words Have Weight Kinetic Type">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="saas">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/05-kinetic-manifesto-16x9.jpg">
+                <source src="media/05-kinetic-manifesto.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>05 &middot; Launch &amp; Event Sizzle</span>
+                <span>15s</span>
+              </div>
+              <h3>Cut The Noise Kinetic Manifesto</h3>
+              <p>128 BPM Swiss kinetic typography paired with inline mini-UI proof cards for Product Hunt launches, keynote openers, and paid ads.</p>
+              <button class="pick-style-btn" type="button" data-style="05 - Cut The Noise Kinetic Manifesto">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="editorial dtc">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/01-vox-collage-16x9.jpg">
+                <source src="media/01-vox-collage.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>01 &middot; Editorial Explainer</span>
+                <span>20s</span>
+              </div>
+              <h3>The 4-Second Leak (Paper Collage)</h3>
+              <p>Documentary-style tactile paper-collage storytelling for marketing breakdowns, conversion teardowns, and founder essays.</p>
+              <button class="pick-style-btn" type="button" data-style="01 - Paper Collage Editorial Explainer">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="data saas">
+            <div class="film-player">
+              <video controls playsinline preload="none" poster="media/03-python-symphony-16x9.jpg">
+                <source src="media/03-python-symphony.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>03 &middot; AI &amp; Quantitative Systems</span>
+                <span>18s</span>
+              </div>
+              <h3>Signal From Noise (Vector Math)</h3>
+              <p>Procedural vector-field motion built in NumPy and Pillow for infrastructure, analytics, and deep-tech product narratives.</p>
+              <button class="pick-style-btn" type="button" data-style="03 - Signal From Noise Vector Math">Request this style &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMERCIAL LANES: Direct Pricing, Retainers, Agency White-Label, Batch Systems -->
+    <section class="pricing-band" id="lanes">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Transparent scope &middot; Zero hourly meter</p>
+            <h2>Fixed launch packages.</h2>
+          </div>
+          <p class="section-sub">
+            Every package includes sound-off readable typography and captions, licensed music and foley mastered to -14 LUFS, and delivery dates agreed in writing.
+          </p>
+        </div>
+
+        <div class="tier-list">
+          <div class="tier-row">
+            <div class="tier-title">
+              <span class="tier-num">01</span>
+              <div>
+                <h3>Feature teaser</h3>
+                <p class="tier-timing">5 business days &middot; 1 revision round</p>
+              </div>
+            </div>
+            <p class="tier-desc">
+              Show one flagship feature or visual angle in one post. One 15 to 20 second MP4 using up to 3 core scenes in your choice of 4:5, 9:16, or 16:9. <strong>100% credited toward a full launch film if you upgrade within 7 days.</strong>
+            </p>
+            <div class="tier-price-col">
+              <span class="price">$175</span>
+              <button class="btn btn-secondary btn-sm select-pkg" type="button" data-pkg="Feature Teaser ($175)">Select teaser</button>
+            </div>
+          </div>
+
+          <div class="tier-row tier-featured">
+            <div class="tier-title">
+              <span class="tier-num">02</span>
+              <div>
+                <h3>30-second launch film <span class="badge">Most popular</span></h3>
+                <p class="tier-timing">7 business days &middot; 2 revision rounds</p>
+              </div>
+            </div>
+            <p class="tier-desc">
+              Walk buyers through the full product story from first click to payoff. Includes storyboard approval, up to 6 scenes, and native MP4 masters in both <strong>4:5 social and 16:9 website</strong> formats.
+            </p>
+            <div class="tier-price-col">
+              <span class="price">$450</span>
+              <button class="btn btn-primary btn-sm select-pkg" type="button" data-pkg="30-Second Launch Film ($450)">Select launch film</button>
+            </div>
+          </div>
+
+          <div class="tier-row">
+            <div class="tier-title">
+              <span class="tier-num">03</span>
+              <div>
+                <h3>Full launch kit</h3>
+                <p class="tier-timing">10 business days &middot; 3 revision rounds</p>
+              </div>
+            </div>
+            <p class="tier-desc">
+              Put a 45 to 60 second flagship film on your homepage plus two 15-second ad/social cutdowns across 4:5, 9:16, and 16:9 formats. Includes storyboard approval, closing CTA card, and SRT captions.
+            </p>
+            <div class="tier-price-col">
+              <span class="price">$950</span>
+              <button class="btn btn-secondary btn-sm select-pkg" type="button" data-pkg="Full Launch Kit ($950)">Select launch kit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURRING, AGENCY WHITE-LABEL & BATCH SYSTEMS -->
+    <section class="partners-band" id="agencies">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Beyond one-off videos</p>
+            <h2>Built for SaaS teams, agencies, and catalog scale.</h2>
+          </div>
+          <p class="section-sub">
+            Three commercial models designed for teams that ship continuously or need a reliable behind-the-scenes motion partner.
+          </p>
+        </div>
+
+        <div class="lanes-grid">
+          <article class="lane-card">
+            <span class="lane-kicker">Recurring SaaS</span>
+            <h3>Monthly Release Video Retainer</h3>
+            <p class="lane-price">$1,200 <span>/ month</span></p>
+            <p class="lane-body">
+              Turn every product release and changelog into 2 crisp 30-second UI motion cuts per month. Your typography, colors, and UI shell live in a dedicated brand template so every launch ships in 5 days without creative drag.
+            </p>
+            <ul class="lane-list">
+              <li>2 release videos per month (4:5 + 16:9 each)</li>
+              <li>Dedicated brand-locked code template</li>
+              <li>Cancel or pause anytime before next billing cycle</li>
+            </ul>
+            <button class="btn btn-secondary btn-block select-pkg" type="button" data-pkg="Monthly Release Retainer ($1,200/mo)">Inquire on retainer</button>
+          </article>
+
+          <article class="lane-card">
+            <span class="lane-kicker">White-Label Partner</span>
+            <h3>Agency Overflow &amp; Studio Partner</h3>
+            <p class="lane-price">Flat partner rates</p>
+            <p class="lane-body">
+              For Webflow, Framer, Shopify, pitch-deck, and crowdfunding studios whose clients ask for hero loops, 3D cutaways, or launch explainers. Direct turnaround under your NDA with zero studio branding on deliverables.
+            </p>
+            <ul class="lane-list">
+              <li>Priority 4 to 7 day turnaround for client launches</li>
+              <li>White-label delivery + partner margin room</li>
+              <li>Direct comms with the developer building the frames</li>
+            </ul>
+            <button class="btn btn-primary btn-block select-pkg" type="button" data-pkg="Agency White-Label Partnership">Request agency rate card</button>
+          </article>
+
+          <article class="lane-card">
+            <span class="lane-kicker">Programmatic Scale</span>
+            <h3>Data-Driven Batch Video Systems</h3>
+            <p class="lane-price">From $1,500 <span>/ system</span></p>
+            <p class="lane-body">
+              One master visual engine rendered into 20 to 200 localized, SKU-specific, or account-based video variants straight from your spreadsheet or JSON feed. Built for multi-location brands, e-commerce catalogs, and B2B outbound.
+            </p>
+            <ul class="lane-list">
+              <li>1 custom master template + batch render pipeline</li>
+              <li>Automatic copy, price, logo, and aspect-ratio swaps</li>
+              <li>Delivered as rendered MP4s or reusable render script</li>
+            </ul>
+            <button class="btn btn-secondary btn-block select-pkg" type="button" data-pkg="Programmatic Batch Video System ($1,500+)">Scope a batch system</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-band" id="faq">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">Straight answers</p>
+          <h2>Common questions.</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Do you need CAD files, Figma files, or access to real customer data?</summary>
+            <p>No. For SaaS videos, public pages or a test account with demo data is all we need. For 3D hardware or architectural cutaways, clean product photos, dimensions, or a 2D floor plan are enough.</p>
+          </details>
+          <details>
+            <summary>Do these work with sound muted on LinkedIn, X, and Product Hunt?</summary>
+            <p>Yes. Every film is paced and captioned so the story lands clearly with audio off, while still carrying custom licensed music and foley mastered to -14 LUFS when viewers unmute.</p>
+          </details>
+          <details>
+            <summary>Can we update copy, pricing, or app screens after launch?</summary>
+            <p>Yes. Because every scene is authored in structured source code rather than flattened timeline effects, swapping a headline, updating a chart, or re-exporting another aspect ratio is a quick follow-up rather than a full rebuild.</p>
+          </details>
+          <details>
+            <summary>Can agencies resell these white-label under NDA?</summary>
+            <p>Yes. Agency partners receive unbranded MP4 masters and workprints, fixed wholesale turnaround windows, and NDA coverage by default.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECT BRIEF BUILDER -->
+    <section class="brief-band" id="brief">
+      <div class="wrap brief-grid">
+        <div class="brief-intro">
+          <p class="eyebrow">Start without a 45-minute discovery call</p>
+          <h2>Send your product link and launch date.</h2>
+          <p class="lead">
+            Pick a package and visual direction. You get a concrete 2-line angle, fixed price, and exact delivery date back within one business day.
+          </p>
+          <div class="direct-routes">
+            <p><strong>Direct email:</strong> <a href="mailto:alex@westchesterai.com">alex@westchesterai.com</a></p>
+            <p><strong>Phone / text:</strong> <a href="tel:+19143619414">(914) 361-9414</a></p>
+            <p><strong>Prefer a quick call?</strong> <a href="https://westchesterai.com/contact" target="_blank" rel="noopener">Book a 15-minute scope call &rarr;</a></p>
+          </div>
+        </div>
+
+        <form class="brief-form" id="briefForm">
+          <div class="form-row">
+            <label for="pkgSelect">Engagement</label>
+            <select id="pkgSelect" name="package">
+              <option value="30-Second Launch Film ($450)">30-Second Launch Film ($450)</option>
+              <option value="Feature Teaser ($175)">Feature Teaser ($175)</option>
+              <option value="Full Launch Kit ($950)">Full Launch Kit ($950)</option>
+              <option value="Monthly Release Retainer ($1,200/mo)">Monthly Release Retainer ($1,200/mo)</option>
+              <option value="Agency White-Label Partnership">Agency White-Label Partnership</option>
+              <option value="Programmatic Batch Video System ($1,500+)">Programmatic Batch Video System ($1,500+)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="styleSelect">Reference style (optional)</label>
+            <select id="styleSelect" name="style">
+              <option value="Open to your recommendation">Open to your recommendation</option>
+              <option value="12 - 3D Floating Mobile App Launch">12 - 3D Floating Mobile App Launch</option>
+              <option value="07 - Code to Live SaaS Product Flow">07 - Code to Live SaaS Product Flow</option>
+              <option value="13 - Editorial Luxury DTC Product Ad">13 - Editorial Luxury DTC Product Ad</option>
+              <option value="02 - Exploded 3D Hardware Scan">02 - Exploded 3D Hardware Scan</option>
+              <option value="04 - Blueprint to 3D Finish Studio">04 - Blueprint to 3D Finish Studio</option>
+              <option value="11 - Pop-Up Paper-Craft Stop-Motion">11 - Pop-Up Paper-Craft Stop-Motion</option>
+              <option value="09 - Risograph 2.5D Story on Twos">09 - Risograph 2.5D Story on Twos</option>
+              <option value="06 - Compounding Engine Financial Chart">06 - Compounding Engine Financial Chart</option>
+              <option value="08 - Topography 3D Terrain Data">08 - Topography 3D Terrain Data</option>
+              <option value="10 - Words Have Weight Kinetic Type">10 - Words Have Weight Kinetic Type</option>
+              <option value="05 - Cut The Noise Kinetic Manifesto">05 - Cut The Noise Kinetic Manifesto</option>
+              <option value="01 - Paper Collage Editorial Explainer">01 - Paper Collage Editorial Explainer</option>
+              <option value="03 - Signal From Noise Vector Math">03 - Signal From Noise Vector Math</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="productUrl">Product, app, or agency URL</label>
+            <input id="productUrl" name="url" type="url" placeholder="https://yourproduct.com" required>
+          </div>
+
+          <div class="form-row">
+            <label for="goalNote">One thing the video needs to show + target date</label>
+            <textarea id="goalNote" name="goal" rows="3" placeholder="Example: Launching v2 on Product Hunt next Tuesday. Need to show our live dashboard importing CSVs in 30 seconds."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Open pre-filled email</button>
+            <button class="btn btn-secondary" type="button" id="copyBriefBtn">Copy brief to clipboard</button>
+          </div>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Colombo Motion</strong> &middot; Code-rendered product, explainer, and 3D motion by Alex Colombo.</p>
+      <p>
+        <a href="mailto:alex@westchesterai.com">alex@westchesterai.com</a> &middot;
+        <a href="https://westchesterai.com/video" target="_blank" rel="noopener">WestchesterAI Video</a> &middot;
+        <a href="https://www.upwork.com/freelancers/alexc74" target="_blank" rel="noopener">Upwork</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
