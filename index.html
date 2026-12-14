@@ -18,7 +18,7 @@
         <span class="brand-name">Colombo Motion</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="#screening-room">13 Styles</a>
+        <a href="#screening-room">14 Studies</a>
         <a href="#lanes">Pricing &amp; Retainers</a>
         <a href="#agencies">For Agencies</a>
         <a href="#faq">FAQ</a>
@@ -53,10 +53,10 @@
               controls
               playsinline
               preload="none"
-              poster="media/00-showreel-16x9.jpg?v=20261214"
+              poster="media/00-showreel-16x9.jpg?v=20261214b"
               aria-label="32-second studio reel with Skyletter, 3D product animation and ShowFloor in use"
             >
-              <source src="media/00-showreel.mp4?v=20261214" type="video/mp4">
+              <source src="media/00-showreel.mp4?v=20261214b" type="video/mp4">
             </video>
             <div class="reel-caption-bar">
               <span>Product films &amp; animation &middot; 0:32</span>
@@ -86,12 +86,12 @@
       </div>
     </section>
 
-    <!-- SCREENING ROOM: All 13 films filterable by buyer use case -->
+    <!-- SCREENING ROOM: All 14 films filterable by buyer use case -->
     <section class="screening-band" id="screening-room">
       <div class="wrap">
         <div class="section-head inv-head">
           <div>
-            <p class="eyebrow eyebrow-inv">Screening room &middot; 13 playable studies</p>
+            <p class="eyebrow eyebrow-inv">Screening room &middot; 14 playable studies</p>
             <h2>Find a style for your product.</h2>
           </div>
           <p class="section-sub inv-sub">
@@ -100,7 +100,7 @@
         </div>
 
         <div class="filter-bar" role="tablist" aria-label="Filter films by category">
-          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All 13 films</button>
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All 14 films</button>
           <button class="filter-btn" type="button" data-filter="saas" role="tab" aria-selected="false">SaaS &amp; Apps</button>
           <button class="filter-btn" type="button" data-filter="editorial" role="tab" aria-selected="false">Tactile &amp; Editorial</button>
           <button class="filter-btn" type="button" data-filter="hardware" role="tab" aria-selected="false">3D &amp; Architecture</button>
@@ -109,6 +109,40 @@
         </div>
 
         <div class="film-grid" id="filmGrid">
+          <article class="film-card" data-cats="saas editorial">
+            <div class="film-player">
+              <video aria-label="Loose ends? Task manager concept" controls playsinline preload="none" poster="media/05-kinetic-manifesto-16x9.jpg?v=2">
+                <source src="media/05-kinetic-manifesto.mp4?v=2" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>05 &middot; Kinetic type</span>
+                <span>15s</span>
+              </div>
+              <h3>Loose ends?</h3>
+              <p>Three notes become a task with a deadline and an owner. I used kinetic type and a hand-drawn line to show how the app concept works.</p>
+              <button class="pick-style-btn" type="button" data-style="05 - Loose ends?">Request this style &rarr;</button>
+            </div>
+          </article>
+
+          <article class="film-card" data-cats="saas data">
+            <div class="film-player">
+              <video aria-label="Split a payment" controls playsinline preload="none" poster="media/14-payment.jpg">
+                <source src="media/14-payment.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-body">
+              <div class="film-meta">
+                <span>14 &middot; Fintech</span>
+                <span>6s</span>
+              </div>
+              <h3>Split a payment</h3>
+              <p>One tap splits a $1,000 payment into rent, savings and travel. A six-second banking app concept.</p>
+              <button class="pick-style-btn" type="button" data-style="14 - Split a payment">Request this style &rarr;</button>
+            </div>
+          </article>
+
           <article class="film-card" data-cats="saas dtc">
             <div class="film-player">
               <video controls playsinline preload="none" poster="media/12-mobile-app-3d-16x9.jpg">
@@ -279,22 +313,6 @@
             </div>
           </article>
 
-          <article class="film-card" data-cats="saas">
-            <div class="film-player">
-              <video controls playsinline preload="none" poster="media/05-kinetic-manifesto-16x9.jpg">
-                <source src="media/05-kinetic-manifesto.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="film-body">
-              <div class="film-meta">
-                <span>05 &middot; Launch &amp; Event Sizzle</span>
-                <span>15s</span>
-              </div>
-              <h3>Cut The Noise Kinetic Manifesto</h3>
-              <p>128 BPM Swiss kinetic typography paired with inline mini-UI proof cards for Product Hunt launches, keynote openers, and paid ads.</p>
-              <button class="pick-style-btn" type="button" data-style="05 - Cut The Noise Kinetic Manifesto">Request this style &rarr;</button>
-            </div>
-          </article>
 
           <article class="film-card" data-cats="editorial dtc">
             <div class="film-player">
@@ -524,6 +542,7 @@
             <label for="styleSelect">Reference style (optional)</label>
             <select id="styleSelect" name="style">
               <option value="Open to your recommendation">Open to your recommendation</option>
+              <option value="14 - Split a payment">14 - Split a payment</option>
               <option value="12 - 3D Floating Mobile App Launch">12 - 3D Floating Mobile App Launch</option>
               <option value="07 - Code to Live SaaS Product Flow">07 - Code to Live SaaS Product Flow</option>
               <option value="13 - Editorial Luxury DTC Product Ad">13 - Editorial Luxury DTC Product Ad</option>
@@ -534,7 +553,7 @@
               <option value="06 - Compounding Engine Financial Chart">06 - Compounding Engine Financial Chart</option>
               <option value="08 - Topography 3D Terrain Data">08 - Topography 3D Terrain Data</option>
               <option value="10 - Words Have Weight Kinetic Type">10 - Words Have Weight Kinetic Type</option>
-              <option value="05 - Cut The Noise Kinetic Manifesto">05 - Cut The Noise Kinetic Manifesto</option>
+              <option value="05 - Loose ends?">05 - Loose ends?</option>
               <option value="01 - Paper Collage Editorial Explainer">01 - Paper Collage Editorial Explainer</option>
               <option value="03 - Signal From Noise Vector Math">03 - Signal From Noise Vector Math</option>
             </select>
