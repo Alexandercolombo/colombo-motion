@@ -1,45 +1,4 @@
 (() => {
-  // 1. Dealt scroll moment: progressive word-highlight statement
-  const statementEl = document.getElementById('wordHighlight');
-  if (statementEl) {
-    const tokens = [];
-    statementEl.childNodes.forEach((node) => {
-      const isAccent = node.nodeType === 1 && node.classList.contains('accent-word');
-      const raw = node.textContent || '';
-      raw.split(/(\s+)/).forEach((part) => {
-        if (!part) return;
-        if (/^\s+$/.test(part)) {
-          tokens.push(document.createTextNode(part));
-        } else {
-          const span = document.createElement('span');
-          span.className = isAccent ? 'wh-word is-accent' : 'wh-word';
-          span.textContent = part;
-          tokens.push(span);
-        }
-      });
-    });
-
-    statementEl.innerHTML = '';
-    tokens.forEach((t) => statementEl.appendChild(t));
-
-    const words = Array.from(statementEl.querySelectorAll('.wh-word'));
-    const updateHighlight = () => {
-      const rect = statementEl.getBoundingClientRect();
-      const vh = window.innerHeight || 800;
-      const start = vh * 0.82;
-      const end = vh * 0.28;
-      const progress = Math.min(1, Math.max(0, (start - rect.top) / (start - end)));
-      const litCount = Math.round(progress * words.length);
-      words.forEach((w, idx) => {
-        w.classList.toggle('is-lit', idx < litCount);
-      });
-    };
-
-    updateHighlight();
-    window.addEventListener('scroll', updateHighlight, { passive: true });
-    window.addEventListener('resize', updateHighlight, { passive: true });
-  }
-
   // 2. Screening room buyer-lane filters
   const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
   const filmCards = Array.from(document.querySelectorAll('.film-card'));
